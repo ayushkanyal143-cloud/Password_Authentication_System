@@ -1,0 +1,8 @@
+{
+    "ayush": {
+        "salt": "ed91d7054ae2166601970a2903e62b37",
+        "password_hash": "ab758d570a9dea91ed7829e84c6db4b06222e937a3e8605fef49a653110f3070",
+        "failed_attempts": 3,
+        "locked": true
+    }
+}
